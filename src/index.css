@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+*{
+    user-select: none;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+    cursor: pointer;
+}
